@@ -1,6 +1,6 @@
 ! 合并广告规则文件 (自动生成)
 ! 来源: AntiAD, ADRules
-! Update: 2026-12-10 06:00:08 UTC
+! Update: 2026-12-11 07:51:55 UTC
 ! Total unique rules: 239281
 ! Duplicate rules found: 81171
 
